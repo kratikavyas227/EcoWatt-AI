@@ -1,0 +1,46 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+.stApp {
+    background: #f3f8f4;
+    font-family: 'Inter', sans-serif;
+}
+
+[data-testid="stSidebar"] {
+    background: #e4f1e7;
+}
+
+.main-title {
+    color: #14532d;
+    font-size: 38px;
+    font-weight: 800;
+}
+
+.subtitle {
+    color: #64748b;
+    font-size: 15px;
+}
+
+[data-testid="stMetric"] {
+    background: white;
+    padding: 20px;
+    border-radius: 14px;
+    border: 1px solid #dce9df;
+}
+
+div.stButton > button {
+    background: #16834b;
+    color: white;
+    border-radius: 9px;
+    border: none;
+    font-weight: 600;
+}
+
+div.stButton > button:hover {
+    background: #116438;
+    color: white;
+}
+
+h1, h2, h3 {
+    color: #14532d;
+}
